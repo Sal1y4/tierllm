@@ -1,0 +1,1969 @@
+{
+ "summary": {
+  "label": "tierllm_host",
+  "time_s": 22.02,
+  "requests": 192,
+  "input_tok_per_s": 18595,
+  "output_tok_per_s": 641,
+  "ttft_mean_ms": 420.4,
+  "ttft_p50_ms": 265.3,
+  "ttft_p90_ms": 1074.0,
+  "ttft_p99_ms": 1345.1,
+  "ttft_later_rounds_mean_ms": 438.3,
+  "prompt_tokens": 409371,
+  "cache_hit_tokens": 319024,
+  "hit_rate": 0.779,
+  "host_loaded_tokens": 315904,
+  "prefill_tokens_computed": 90353,
+  "retractions": 1,
+  "evicted_pages": 24012,
+  "dropped_pages": 150,
+  "host_skipped_tokens": 1692384,
+  "host_load_waits": 734,
+  "d2h_pages": 13997,
+  "h2d_pages": 19744,
+  "blocking_waits": 168,
+  "blocking_wait_ms": 1148.9,
+  "config": {
+   "model": "Qwen/Qwen3-1.7B",
+   "sessions": 32,
+   "rounds": 6,
+   "first_len": 1200,
+   "turn_len": 300,
+   "out_len": 100,
+   "clients": 16,
+   "gpu_pages": 2048,
+   "host_pages": 4500,
+   "policy": "write_back",
+   "no_radix": false,
+   "no_prefetch": false,
+   "no_graph": false,
+   "chunk": 2048,
+   "seed": 0,
+   "label": "tierllm_host",
+   "out": "results/multiturn/repeat/1.7b/tierllm_host_1.json"
+  }
+ },
+ "records": [
+  {
+   "round": 0,
+   "session": 3,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 320.93458995223045,
+   "latency_ms": 1544.718483928591,
+   "out": 53
+  },
+  {
+   "round": 0,
+   "session": 12,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 855.0094690872356,
+   "latency_ms": 1622.2338950028643,
+   "out": 54
+  },
+  {
+   "round": 0,
+   "session": 14,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 961.871261941269,
+   "latency_ms": 1711.7122099734843,
+   "out": 56
+  },
+  {
+   "round": 0,
+   "session": 2,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 213.74153101351112,
+   "latency_ms": 1832.060448010452,
+   "out": 61
+  },
+  {
+   "round": 0,
+   "session": 6,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 534.2287160456181,
+   "latency_ms": 1909.3979829922318,
+   "out": 62
+  },
+  {
+   "round": 0,
+   "session": 10,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 749.0641010226682,
+   "latency_ms": 1998.4621440526098,
+   "out": 64
+  },
+  {
+   "round": 0,
+   "session": 7,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 534.224144066684,
+   "latency_ms": 2086.9034990901127,
+   "out": 66
+  },
+  {
+   "round": 0,
+   "session": 15,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 1003.3281620126218,
+   "latency_ms": 2175.2127340296283,
+   "out": 68
+  },
+  {
+   "round": 0,
+   "session": 8,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 641.2831200286746,
+   "latency_ms": 2273.927699076012,
+   "out": 71
+  },
+  {
+   "round": 0,
+   "session": 1,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 213.7483370024711,
+   "latency_ms": 2373.165010008961,
+   "out": 74
+  },
+  {
+   "round": 0,
+   "session": 5,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 427.7655619662255,
+   "latency_ms": 2450.6110310321674,
+   "out": 75
+  },
+  {
+   "round": 0,
+   "session": 9,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 641.2785899592564,
+   "latency_ms": 2541.129300952889,
+   "out": 76
+  },
+  {
+   "round": 0,
+   "session": 0,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 107.04065498430282,
+   "latency_ms": 2645.00226394739,
+   "out": 79
+  },
+  {
+   "round": 0,
+   "session": 11,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 855.0138149876148,
+   "latency_ms": 2749.406829010695,
+   "out": 82
+  },
+  {
+   "round": 0,
+   "session": 4,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 320.92951505910605,
+   "latency_ms": 2926.9946650601923,
+   "out": 92
+  },
+  {
+   "round": 0,
+   "session": 13,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 961.8759069126099,
+   "latency_ms": 3010.168509907089,
+   "out": 93
+  },
+  {
+   "round": 0,
+   "session": 18,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 77.5207340484485,
+   "latency_ms": 1654.1598910698667,
+   "out": 64
+  },
+  {
+   "round": 0,
+   "session": 19,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 77.13579596020281,
+   "latency_ms": 1576.016993029043,
+   "out": 60
+  },
+  {
+   "round": 0,
+   "session": 17,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 68.0400199489668,
+   "latency_ms": 1889.7452380042523,
+   "out": 75
+  },
+  {
+   "round": 0,
+   "session": 26,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 79.51298996340483,
+   "latency_ms": 1061.436106916517,
+   "out": 54
+  },
+  {
+   "round": 0,
+   "session": 23,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 77.24739401601255,
+   "latency_ms": 1470.9811930079013,
+   "out": 66
+  },
+  {
+   "round": 0,
+   "session": 28,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 83.104687044397,
+   "latency_ms": 1038.0283200647682,
+   "out": 56
+  },
+  {
+   "round": 0,
+   "session": 16,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 77.31438498012722,
+   "latency_ms": 2202.4731029523537,
+   "out": 84
+  },
+  {
+   "round": 0,
+   "session": 24,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 77.40738103166223,
+   "latency_ms": 1514.9814819451421,
+   "out": 67
+  },
+  {
+   "round": 0,
+   "session": 20,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 67.54187995102257,
+   "latency_ms": 1942.481243982911,
+   "out": 80
+  },
+  {
+   "round": 0,
+   "session": 31,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 74.29750810842961,
+   "latency_ms": 852.549514034763,
+   "out": 50
+  },
+  {
+   "round": 0,
+   "session": 25,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 77.21344591118395,
+   "latency_ms": 1629.766020923853,
+   "out": 74
+  },
+  {
+   "round": 0,
+   "session": 22,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 77.28804100770503,
+   "latency_ms": 1991.8673270149156,
+   "out": 86
+  },
+  {
+   "round": 0,
+   "session": 21,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 77.3525140248239,
+   "latency_ms": 2106.28774901852,
+   "out": 90
+  },
+  {
+   "round": 0,
+   "session": 27,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 82.405328983441,
+   "latency_ms": 1675.090778968297,
+   "out": 82
+  },
+  {
+   "round": 0,
+   "session": 29,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 82.80240395106375,
+   "latency_ms": 1728.3456849399954,
+   "out": 96
+  },
+  {
+   "round": 1,
+   "session": 0,
+   "prompt_len": 1579,
+   "cached": 1264,
+   "host_loaded": 0,
+   "ttft_ms": 41.936401976272464,
+   "latency_ms": 1123.1917249970138,
+   "out": 59
+  },
+  {
+   "round": 1,
+   "session": 4,
+   "prompt_len": 1592,
+   "cached": 1280,
+   "host_loaded": 0,
+   "ttft_ms": 36.55184502713382,
+   "latency_ms": 1043.7993420055136,
+   "out": 56
+  },
+  {
+   "round": 0,
+   "session": 30,
+   "prompt_len": 1200,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 83.01020099315792,
+   "latency_ms": 1803.6464519100264,
+   "out": 99
+  },
+  {
+   "round": 1,
+   "session": 2,
+   "prompt_len": 1561,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 71.72946399077773,
+   "latency_ms": 1218.5538409976289,
+   "out": 61
+  },
+  {
+   "round": 1,
+   "session": 7,
+   "prompt_len": 1566,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 40.220516035333276,
+   "latency_ms": 1162.9781200317666,
+   "out": 66
+  },
+  {
+   "round": 1,
+   "session": 12,
+   "prompt_len": 1554,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 88.21073395665735,
+   "latency_ms": 989.3736589001492,
+   "out": 58
+  },
+  {
+   "round": 1,
+   "session": 13,
+   "prompt_len": 1593,
+   "cached": 1280,
+   "host_loaded": 1280,
+   "ttft_ms": 67.47648597229272,
+   "latency_ms": 918.8801699783653,
+   "out": 54
+  },
+  {
+   "round": 1,
+   "session": 1,
+   "prompt_len": 1574,
+   "cached": 1264,
+   "host_loaded": 64,
+   "ttft_ms": 28.92312395852059,
+   "latency_ms": 1751.7193069215864,
+   "out": 96
+  },
+  {
+   "round": 1,
+   "session": 3,
+   "prompt_len": 1553,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 101.4772120397538,
+   "latency_ms": 1647.8033380117267,
+   "out": 86
+  },
+  {
+   "round": 1,
+   "session": 8,
+   "prompt_len": 1571,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 76.79169706534594,
+   "latency_ms": 1422.6857390021905,
+   "out": 76
+  },
+  {
+   "round": 1,
+   "session": 10,
+   "prompt_len": 1564,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 41.397730936296284,
+   "latency_ms": 1347.0423410180956,
+   "out": 75
+  },
+  {
+   "round": 1,
+   "session": 5,
+   "prompt_len": 1575,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 64.06674406025559,
+   "latency_ms": 1678.636555094272,
+   "out": 88
+  },
+  {
+   "round": 1,
+   "session": 6,
+   "prompt_len": 1562,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 30.11820698156953,
+   "latency_ms": 1670.2594809466973,
+   "out": 90
+  },
+  {
+   "round": 1,
+   "session": 11,
+   "prompt_len": 1582,
+   "cached": 1280,
+   "host_loaded": 1280,
+   "ttft_ms": 84.52147897332907,
+   "latency_ms": 1414.361992967315,
+   "out": 72
+  },
+  {
+   "round": 1,
+   "session": 9,
+   "prompt_len": 1576,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 95.20412993151695,
+   "latency_ms": 1670.8830099087209,
+   "out": 85
+  },
+  {
+   "round": 1,
+   "session": 14,
+   "prompt_len": 1556,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 79.13573901169002,
+   "latency_ms": 1260.7647749828175,
+   "out": 63
+  },
+  {
+   "round": 1,
+   "session": 15,
+   "prompt_len": 1568,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 97.18938998412341,
+   "latency_ms": 1336.3200549501926,
+   "out": 68
+  },
+  {
+   "round": 1,
+   "session": 17,
+   "prompt_len": 1575,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 60.266032931394875,
+   "latency_ms": 1094.9445629958063,
+   "out": 56
+  },
+  {
+   "round": 1,
+   "session": 18,
+   "prompt_len": 1564,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 94.24510097596794,
+   "latency_ms": 1295.121760922484,
+   "out": 69
+  },
+  {
+   "round": 1,
+   "session": 19,
+   "prompt_len": 1560,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 71.72499597072601,
+   "latency_ms": 1118.6050359392539,
+   "out": 56
+  },
+  {
+   "round": 1,
+   "session": 21,
+   "prompt_len": 1590,
+   "cached": 1280,
+   "host_loaded": 1280,
+   "ttft_ms": 70.68910507950932,
+   "latency_ms": 1049.9188690446317,
+   "out": 53
+  },
+  {
+   "round": 1,
+   "session": 28,
+   "prompt_len": 1556,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 40.18151399213821,
+   "latency_ms": 830.8643930358812,
+   "out": 51
+  },
+  {
+   "round": 1,
+   "session": 23,
+   "prompt_len": 1566,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 91.0107740201056,
+   "latency_ms": 1233.0376550089568,
+   "out": 65
+  },
+  {
+   "round": 1,
+   "session": 16,
+   "prompt_len": 1584,
+   "cached": 1280,
+   "host_loaded": 1280,
+   "ttft_ms": 40.29920999892056,
+   "latency_ms": 1782.4117520358413,
+   "out": 95
+  },
+  {
+   "round": 1,
+   "session": 20,
+   "prompt_len": 1580,
+   "cached": 1280,
+   "host_loaded": 1280,
+   "ttft_ms": 40.65038403496146,
+   "latency_ms": 1483.801620081067,
+   "out": 78
+  },
+  {
+   "round": 1,
+   "session": 29,
+   "prompt_len": 1596,
+   "cached": 1296,
+   "host_loaded": 1296,
+   "ttft_ms": 54.79504296090454,
+   "latency_ms": 1044.4566790247336,
+   "out": 62
+  },
+  {
+   "round": 1,
+   "session": 25,
+   "prompt_len": 1574,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 67.2720109578222,
+   "latency_ms": 1327.3615119978786,
+   "out": 70
+  },
+  {
+   "round": 1,
+   "session": 24,
+   "prompt_len": 1567,
+   "cached": 1264,
+   "host_loaded": 1264,
+   "ttft_ms": 40.269902907311916,
+   "latency_ms": 1414.8059139261022,
+   "out": 77
+  },
+  {
+   "round": 1,
+   "session": 27,
+   "prompt_len": 1582,
+   "cached": 1280,
+   "host_loaded": 1280,
+   "ttft_ms": 63.58706206083298,
+   "latency_ms": 1375.4876450402662,
+   "out": 74
+  },
+  {
+   "round": 1,
+   "session": 26,
+   "prompt_len": 1554,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 90.20717907696962,
+   "latency_ms": 1499.6434970526025,
+   "out": 77
+  },
+  {
+   "round": 2,
+   "session": 0,
+   "prompt_len": 1938,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 83.0820199334994,
+   "latency_ms": 1035.5135740246624,
+   "out": 52
+  },
+  {
+   "round": 1,
+   "session": 22,
+   "prompt_len": 1586,
+   "cached": 1280,
+   "host_loaded": 1280,
+   "ttft_ms": 91.02363302372396,
+   "latency_ms": 1816.7522650910541,
+   "out": 90
+  },
+  {
+   "round": 1,
+   "session": 30,
+   "prompt_len": 1599,
+   "cached": 1296,
+   "host_loaded": 1296,
+   "ttft_ms": 40.429171989671886,
+   "latency_ms": 1507.0331119932234,
+   "out": 82
+  },
+  {
+   "round": 2,
+   "session": 1,
+   "prompt_len": 1970,
+   "cached": 1664,
+   "host_loaded": 1664,
+   "ttft_ms": 44.4742530817166,
+   "latency_ms": 1232.183019979857,
+   "out": 65
+  },
+  {
+   "round": 2,
+   "session": 4,
+   "prompt_len": 1948,
+   "cached": 1648,
+   "host_loaded": 1648,
+   "ttft_ms": 68.42381099704653,
+   "latency_ms": 1061.802897020243,
+   "out": 51
+  },
+  {
+   "round": 1,
+   "session": 31,
+   "prompt_len": 1550,
+   "cached": 1248,
+   "host_loaded": 1248,
+   "ttft_ms": 83.16548995207995,
+   "latency_ms": 1766.578127979301,
+   "out": 95
+  },
+  {
+   "round": 2,
+   "session": 5,
+   "prompt_len": 1963,
+   "cached": 1648,
+   "host_loaded": 1648,
+   "ttft_ms": 30.93911102041602,
+   "latency_ms": 1318.7290470814332,
+   "out": 72
+  },
+  {
+   "round": 2,
+   "session": 8,
+   "prompt_len": 1947,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 85.50584595650434,
+   "latency_ms": 1146.0815459722653,
+   "out": 60
+  },
+  {
+   "round": 2,
+   "session": 2,
+   "prompt_len": 1922,
+   "cached": 1616,
+   "host_loaded": 1616,
+   "ttft_ms": 31.5382870612666,
+   "latency_ms": 1666.3317059865221,
+   "out": 93
+  },
+  {
+   "round": 2,
+   "session": 13,
+   "prompt_len": 1947,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 89.76974000688642,
+   "latency_ms": 900.8494529407471,
+   "out": 53
+  },
+  {
+   "round": 2,
+   "session": 14,
+   "prompt_len": 1919,
+   "cached": 1616,
+   "host_loaded": 1616,
+   "ttft_ms": 43.11518894974142,
+   "latency_ms": 937.7746529644355,
+   "out": 53
+  },
+  {
+   "round": 2,
+   "session": 10,
+   "prompt_len": 1939,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 90.62299493234605,
+   "latency_ms": 1262.2537129791453,
+   "out": 65
+  },
+  {
+   "round": 2,
+   "session": 6,
+   "prompt_len": 1952,
+   "cached": 1648,
+   "host_loaded": 1648,
+   "ttft_ms": 68.64204490557313,
+   "latency_ms": 1535.5417269747704,
+   "out": 77
+  },
+  {
+   "round": 2,
+   "session": 3,
+   "prompt_len": 1939,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 67.42749700788409,
+   "latency_ms": 1937.9384940257296,
+   "out": 97
+  },
+  {
+   "round": 2,
+   "session": 11,
+   "prompt_len": 1954,
+   "cached": 1648,
+   "host_loaded": 1648,
+   "ttft_ms": 67.9661069298163,
+   "latency_ms": 1342.551031964831,
+   "out": 68
+  },
+  {
+   "round": 2,
+   "session": 12,
+   "prompt_len": 1912,
+   "cached": 1600,
+   "host_loaded": 1600,
+   "ttft_ms": 58.766884030774236,
+   "latency_ms": 1399.921853095293,
+   "out": 71
+  },
+  {
+   "round": 2,
+   "session": 15,
+   "prompt_len": 1936,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 70.79709705431014,
+   "latency_ms": 1122.367257019505,
+   "out": 53
+  },
+  {
+   "round": 2,
+   "session": 7,
+   "prompt_len": 1932,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 85.6021229410544,
+   "latency_ms": 1827.077911933884,
+   "out": 90
+  },
+  {
+   "round": 2,
+   "session": 9,
+   "prompt_len": 1961,
+   "cached": 1648,
+   "host_loaded": 1648,
+   "ttft_ms": 69.88372607156634,
+   "latency_ms": 1741.2649149773642,
+   "out": 87
+  },
+  {
+   "round": 2,
+   "session": 17,
+   "prompt_len": 1931,
+   "cached": 1616,
+   "host_loaded": 1616,
+   "ttft_ms": 92.56589191500098,
+   "latency_ms": 1189.625285915099,
+   "out": 55
+  },
+  {
+   "round": 2,
+   "session": 16,
+   "prompt_len": 1979,
+   "cached": 1664,
+   "host_loaded": 1664,
+   "ttft_ms": 89.45497695822269,
+   "latency_ms": 1503.0854049837217,
+   "out": 75
+  },
+  {
+   "round": 2,
+   "session": 22,
+   "prompt_len": 1976,
+   "cached": 1664,
+   "host_loaded": 1664,
+   "ttft_ms": 125.99047005642205,
+   "latency_ms": 1095.9869700018317,
+   "out": 51
+  },
+  {
+   "round": 2,
+   "session": 24,
+   "prompt_len": 1944,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 113.67717594839633,
+   "latency_ms": 1014.528707950376,
+   "out": 50
+  },
+  {
+   "round": 2,
+   "session": 21,
+   "prompt_len": 1943,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 120.05988904275,
+   "latency_ms": 1347.6381070213392,
+   "out": 66
+  },
+  {
+   "round": 2,
+   "session": 20,
+   "prompt_len": 1958,
+   "cached": 1648,
+   "host_loaded": 1648,
+   "ttft_ms": 132.5719450833276,
+   "latency_ms": 1397.1329960040748,
+   "out": 69
+  },
+  {
+   "round": 2,
+   "session": 19,
+   "prompt_len": 1916,
+   "cached": 1600,
+   "host_loaded": 1600,
+   "ttft_ms": 95.02895292825997,
+   "latency_ms": 1553.828261909075,
+   "out": 75
+  },
+  {
+   "round": 2,
+   "session": 18,
+   "prompt_len": 1933,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 93.55985990259796,
+   "latency_ms": 1770.3139189397916,
+   "out": 87
+  },
+  {
+   "round": 2,
+   "session": 23,
+   "prompt_len": 1931,
+   "cached": 1616,
+   "host_loaded": 1616,
+   "ttft_ms": 93.27477100305259,
+   "latency_ms": 1559.7726489650086,
+   "out": 79
+  },
+  {
+   "round": 2,
+   "session": 25,
+   "prompt_len": 1944,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 88.9145489782095,
+   "latency_ms": 1478.9108419790864,
+   "out": 78
+  },
+  {
+   "round": 2,
+   "session": 27,
+   "prompt_len": 1956,
+   "cached": 1648,
+   "host_loaded": 1648,
+   "ttft_ms": 112.50779090914875,
+   "latency_ms": 1599.4414049200714,
+   "out": 88
+  },
+  {
+   "round": 2,
+   "session": 31,
+   "prompt_len": 1945,
+   "cached": 1632,
+   "host_loaded": 1632,
+   "ttft_ms": 118.51887498050928,
+   "latency_ms": 1354.8467210493982,
+   "out": 77
+  },
+  {
+   "round": 2,
+   "session": 26,
+   "prompt_len": 1931,
+   "cached": 1616,
+   "host_loaded": 1616,
+   "ttft_ms": 93.91877194866538,
+   "latency_ms": 1695.5546629615128,
+   "out": 92
+  },
+  {
+   "round": 2,
+   "session": 30,
+   "prompt_len": 1981,
+   "cached": 1680,
+   "host_loaded": 1680,
+   "ttft_ms": 131.99967902619392,
+   "latency_ms": 1546.483849058859,
+   "out": 83
+  },
+  {
+   "round": 3,
+   "session": 1,
+   "prompt_len": 2335,
+   "cached": 2032,
+   "host_loaded": 2032,
+   "ttft_ms": 96.90783696714789,
+   "latency_ms": 1215.6951338984072,
+   "out": 65
+  },
+  {
+   "round": 2,
+   "session": 28,
+   "prompt_len": 1907,
+   "cached": 1600,
+   "host_loaded": 1600,
+   "ttft_ms": 93.19962793961167,
+   "latency_ms": 1786.5432929247618,
+   "out": 96
+  },
+  {
+   "round": 3,
+   "session": 0,
+   "prompt_len": 2290,
+   "cached": 1984,
+   "host_loaded": 1984,
+   "ttft_ms": 95.87286307942122,
+   "latency_ms": 1577.9918690677732,
+   "out": 83
+  },
+  {
+   "round": 2,
+   "session": 29,
+   "prompt_len": 1958,
+   "cached": 1648,
+   "host_loaded": 1648,
+   "ttft_ms": 93.59481499996036,
+   "latency_ms": 1909.0040179435164,
+   "out": 100
+  },
+  {
+   "round": 3,
+   "session": 3,
+   "prompt_len": 2336,
+   "cached": 2032,
+   "host_loaded": 2032,
+   "ttft_ms": 214.46633304003626,
+   "latency_ms": 1417.5221979385242,
+   "out": 66
+  },
+  {
+   "round": 3,
+   "session": 4,
+   "prompt_len": 2299,
+   "cached": 1984,
+   "host_loaded": 1984,
+   "ttft_ms": 154.94945703539997,
+   "latency_ms": 1435.5367600219324,
+   "out": 72
+  },
+  {
+   "round": 3,
+   "session": 7,
+   "prompt_len": 2322,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 209.9148309789598,
+   "latency_ms": 1157.6290249358863,
+   "out": 54
+  },
+  {
+   "round": 3,
+   "session": 6,
+   "prompt_len": 2329,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 182.57271207403392,
+   "latency_ms": 1462.2555890819058,
+   "out": 73
+  },
+  {
+   "round": 3,
+   "session": 2,
+   "prompt_len": 2315,
+   "cached": 2000,
+   "host_loaded": 2000,
+   "ttft_ms": 150.71766101755202,
+   "latency_ms": 1930.2153260214254,
+   "out": 99
+  },
+  {
+   "round": 3,
+   "session": 9,
+   "prompt_len": 2348,
+   "cached": 2048,
+   "host_loaded": 2048,
+   "ttft_ms": 391.6744439629838,
+   "latency_ms": 1426.5743989963084,
+   "out": 56
+  },
+  {
+   "round": 3,
+   "session": 13,
+   "prompt_len": 2300,
+   "cached": 2000,
+   "host_loaded": 2000,
+   "ttft_ms": 188.61698103137314,
+   "latency_ms": 1059.8738050321117,
+   "out": 51
+  },
+  {
+   "round": 3,
+   "session": 10,
+   "prompt_len": 2304,
+   "cached": 2000,
+   "host_loaded": 2000,
+   "ttft_ms": 178.1054870225489,
+   "latency_ms": 1324.2860970785841,
+   "out": 62
+  },
+  {
+   "round": 3,
+   "session": 8,
+   "prompt_len": 2307,
+   "cached": 2000,
+   "host_loaded": 2000,
+   "ttft_ms": 343.99402397684753,
+   "latency_ms": 1633.4323449991643,
+   "out": 65
+  },
+  {
+   "round": 3,
+   "session": 5,
+   "prompt_len": 2335,
+   "cached": 2032,
+   "host_loaded": 2032,
+   "ttft_ms": 240.75275706127286,
+   "latency_ms": 2108.475510030985,
+   "out": 100
+  },
+  {
+   "round": 3,
+   "session": 12,
+   "prompt_len": 2283,
+   "cached": 1968,
+   "host_loaded": 1968,
+   "ttft_ms": 262.83129199873656,
+   "latency_ms": 1561.0542310168967,
+   "out": 71
+  },
+  {
+   "round": 3,
+   "session": 16,
+   "prompt_len": 2354,
+   "cached": 2048,
+   "host_loaded": 2048,
+   "ttft_ms": 436.41833402216434,
+   "latency_ms": 1450.0343860127032,
+   "out": 59
+  },
+  {
+   "round": 3,
+   "session": 11,
+   "prompt_len": 2322,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 273.9017700077966,
+   "latency_ms": 1916.7303520953283,
+   "out": 90
+  },
+  {
+   "round": 3,
+   "session": 17,
+   "prompt_len": 2286,
+   "cached": 1984,
+   "host_loaded": 1984,
+   "ttft_ms": 313.12868907116354,
+   "latency_ms": 1574.7191600967199,
+   "out": 73
+  },
+  {
+   "round": 3,
+   "session": 15,
+   "prompt_len": 2289,
+   "cached": 1984,
+   "host_loaded": 1984,
+   "ttft_ms": 384.34386102017015,
+   "latency_ms": 1879.0301099652424,
+   "out": 84
+  },
+  {
+   "round": 3,
+   "session": 14,
+   "prompt_len": 2272,
+   "cached": 1968,
+   "host_loaded": 1968,
+   "ttft_ms": 273.1276979902759,
+   "latency_ms": 1962.2724379878491,
+   "out": 96
+  },
+  {
+   "round": 3,
+   "session": 18,
+   "prompt_len": 2320,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 391.6612089378759,
+   "latency_ms": 1681.2593099894002,
+   "out": 71
+  },
+  {
+   "round": 3,
+   "session": 20,
+   "prompt_len": 2327,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 441.03337393607944,
+   "latency_ms": 1557.2536489926279,
+   "out": 63
+  },
+  {
+   "round": 3,
+   "session": 23,
+   "prompt_len": 2310,
+   "cached": 2000,
+   "host_loaded": 2000,
+   "ttft_ms": 241.03627004660666,
+   "latency_ms": 1163.9086559880525,
+   "out": 56
+  },
+  {
+   "round": 3,
+   "session": 19,
+   "prompt_len": 2291,
+   "cached": 1984,
+   "host_loaded": 1984,
+   "ttft_ms": 317.5938699860126,
+   "latency_ms": 1742.1847650548443,
+   "out": 76
+  },
+  {
+   "round": 3,
+   "session": 22,
+   "prompt_len": 2327,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 306.0743969399482,
+   "latency_ms": 1660.6754569802433,
+   "out": 76
+  },
+  {
+   "round": 3,
+   "session": 21,
+   "prompt_len": 2309,
+   "cached": 2000,
+   "host_loaded": 2000,
+   "ttft_ms": 331.38166298158467,
+   "latency_ms": 1772.310875938274,
+   "out": 80
+  },
+  {
+   "round": 3,
+   "session": 25,
+   "prompt_len": 2322,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 369.3880819482729,
+   "latency_ms": 1541.083985939622,
+   "out": 67
+  },
+  {
+   "round": 3,
+   "session": 27,
+   "prompt_len": 2344,
+   "cached": 2032,
+   "host_loaded": 2032,
+   "ttft_ms": 508.95214499905705,
+   "latency_ms": 1578.5677939420566,
+   "out": 61
+  },
+  {
+   "round": 3,
+   "session": 24,
+   "prompt_len": 2294,
+   "cached": 1984,
+   "host_loaded": 1984,
+   "ttft_ms": 267.85899803508073,
+   "latency_ms": 1913.873863988556,
+   "out": 96
+  },
+  {
+   "round": 4,
+   "session": 1,
+   "prompt_len": 2700,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 284.24982097931206,
+   "latency_ms": 1048.2436829479411,
+   "out": 50
+  },
+  {
+   "round": 3,
+   "session": 26,
+   "prompt_len": 2323,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 544.4947979412973,
+   "latency_ms": 1990.7948749605566,
+   "out": 80
+  },
+  {
+   "round": 4,
+   "session": 2,
+   "prompt_len": 2714,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 370.4391340725124,
+   "latency_ms": 1215.8206880558282,
+   "out": 50
+  },
+  {
+   "round": 3,
+   "session": 28,
+   "prompt_len": 2303,
+   "cached": 2000,
+   "host_loaded": 2096,
+   "ttft_ms": 520.0591139728203,
+   "latency_ms": 1912.6849249005318,
+   "out": 78
+  },
+  {
+   "round": 4,
+   "session": 0,
+   "prompt_len": 2673,
+   "cached": 2368,
+   "host_loaded": 2368,
+   "ttft_ms": 261.0033960081637,
+   "latency_ms": 1452.8824139852077,
+   "out": 69
+  },
+  {
+   "round": 4,
+   "session": 3,
+   "prompt_len": 2702,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 470.7048780983314,
+   "latency_ms": 1315.3315500821918,
+   "out": 50
+  },
+  {
+   "round": 3,
+   "session": 29,
+   "prompt_len": 2358,
+   "cached": 2048,
+   "host_loaded": 2144,
+   "ttft_ms": 410.78984807245433,
+   "latency_ms": 1988.5760090546682,
+   "out": 86
+  },
+  {
+   "round": 3,
+   "session": 31,
+   "prompt_len": 2322,
+   "cached": 2016,
+   "host_loaded": 2016,
+   "ttft_ms": 273.7577880034223,
+   "latency_ms": 1803.0314790084958,
+   "out": 85
+  },
+  {
+   "round": 4,
+   "session": 4,
+   "prompt_len": 2671,
+   "cached": 2368,
+   "host_loaded": 2368,
+   "ttft_ms": 632.4194159824401,
+   "latency_ms": 1589.5519229816273,
+   "out": 54
+  },
+  {
+   "round": 3,
+   "session": 30,
+   "prompt_len": 2364,
+   "cached": 2064,
+   "host_loaded": 2064,
+   "ttft_ms": 324.242570088245,
+   "latency_ms": 2002.3478380171582,
+   "out": 94
+  },
+  {
+   "round": 4,
+   "session": 8,
+   "prompt_len": 2672,
+   "cached": 2368,
+   "host_loaded": 2368,
+   "ttft_ms": 638.507602037862,
+   "latency_ms": 1631.542011979036,
+   "out": 56
+  },
+  {
+   "round": 4,
+   "session": 9,
+   "prompt_len": 2704,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 557.9133880091831,
+   "latency_ms": 1603.5123319597915,
+   "out": 62
+  },
+  {
+   "round": 4,
+   "session": 10,
+   "prompt_len": 2666,
+   "cached": 2352,
+   "host_loaded": 2352,
+   "ttft_ms": 551.5944210346788,
+   "latency_ms": 1549.6683400124311,
+   "out": 58
+  },
+  {
+   "round": 4,
+   "session": 5,
+   "prompt_len": 2735,
+   "cached": 2432,
+   "host_loaded": 2544,
+   "ttft_ms": 637.3564510140568,
+   "latency_ms": 2301.8147069960833,
+   "out": 93
+  },
+  {
+   "round": 4,
+   "session": 7,
+   "prompt_len": 2676,
+   "cached": 2368,
+   "host_loaded": 2368,
+   "ttft_ms": 598.2691869139671,
+   "latency_ms": 2183.9125329861417,
+   "out": 90
+  },
+  {
+   "round": 4,
+   "session": 6,
+   "prompt_len": 2702,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 587.412400986068,
+   "latency_ms": 2337.819683016278,
+   "out": 100
+  },
+  {
+   "round": 4,
+   "session": 12,
+   "prompt_len": 2654,
+   "cached": 2352,
+   "host_loaded": 2352,
+   "ttft_ms": 442.1582679497078,
+   "latency_ms": 1918.870239984244,
+   "out": 89
+  },
+  {
+   "round": 4,
+   "session": 13,
+   "prompt_len": 2651,
+   "cached": 2336,
+   "host_loaded": 2336,
+   "ttft_ms": 482.356212916784,
+   "latency_ms": 1748.5886929789558,
+   "out": 75
+  },
+  {
+   "round": 4,
+   "session": 11,
+   "prompt_len": 2712,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 553.15436294768,
+   "latency_ms": 2082.3869169689715,
+   "out": 93
+  },
+  {
+   "round": 4,
+   "session": 15,
+   "prompt_len": 2673,
+   "cached": 2368,
+   "host_loaded": 2368,
+   "ttft_ms": 494.1895779920742,
+   "latency_ms": 1790.5017990851775,
+   "out": 81
+  },
+  {
+   "round": 4,
+   "session": 14,
+   "prompt_len": 2668,
+   "cached": 2368,
+   "host_loaded": 2368,
+   "ttft_ms": 507.97876494470984,
+   "latency_ms": 1966.4983799448237,
+   "out": 87
+  },
+  {
+   "round": 4,
+   "session": 16,
+   "prompt_len": 2713,
+   "cached": 2400,
+   "host_loaded": 2720,
+   "ttft_ms": 595.7479970529675,
+   "latency_ms": 2038.3242740062997,
+   "out": 75
+  },
+  {
+   "round": 4,
+   "session": 17,
+   "prompt_len": 2659,
+   "cached": 2352,
+   "host_loaded": 2352,
+   "ttft_ms": 869.7364489780739,
+   "latency_ms": 2060.998847009614,
+   "out": 64
+  },
+  {
+   "round": 4,
+   "session": 18,
+   "prompt_len": 2691,
+   "cached": 2384,
+   "host_loaded": 2384,
+   "ttft_ms": 863.936734967865,
+   "latency_ms": 2336.8851649574935,
+   "out": 85
+  },
+  {
+   "round": 4,
+   "session": 19,
+   "prompt_len": 2667,
+   "cached": 2352,
+   "host_loaded": 2352,
+   "ttft_ms": 939.3005899619311,
+   "latency_ms": 2395.1581500004977,
+   "out": 84
+  },
+  {
+   "round": 4,
+   "session": 20,
+   "prompt_len": 2690,
+   "cached": 2384,
+   "host_loaded": 2384,
+   "ttft_ms": 1143.602509982884,
+   "latency_ms": 2663.940254948102,
+   "out": 89
+  },
+  {
+   "round": 4,
+   "session": 26,
+   "prompt_len": 2703,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 711.5650420309976,
+   "latency_ms": 1569.7207220364362,
+   "out": 56
+  },
+  {
+   "round": 4,
+   "session": 23,
+   "prompt_len": 2666,
+   "cached": 2352,
+   "host_loaded": 2352,
+   "ttft_ms": 769.4869859842584,
+   "latency_ms": 2023.7106800777838,
+   "out": 71
+  },
+  {
+   "round": 4,
+   "session": 21,
+   "prompt_len": 2689,
+   "cached": 2384,
+   "host_loaded": 2384,
+   "ttft_ms": 770.8382090786472,
+   "latency_ms": 2304.740641033277,
+   "out": 87
+  },
+  {
+   "round": 4,
+   "session": 22,
+   "prompt_len": 2703,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 707.6065799919888,
+   "latency_ms": 2426.612614071928,
+   "out": 98
+  },
+  {
+   "round": 4,
+   "session": 24,
+   "prompt_len": 2690,
+   "cached": 2384,
+   "host_loaded": 2384,
+   "ttft_ms": 794.2500559147447,
+   "latency_ms": 2299.387917970307,
+   "out": 87
+  },
+  {
+   "round": 4,
+   "session": 25,
+   "prompt_len": 2689,
+   "cached": 2384,
+   "host_loaded": 2384,
+   "ttft_ms": 747.0936989411712,
+   "latency_ms": 2357.2352949995548,
+   "out": 96
+  },
+  {
+   "round": 4,
+   "session": 28,
+   "prompt_len": 2681,
+   "cached": 2368,
+   "host_loaded": 2368,
+   "ttft_ms": 762.2430339688435,
+   "latency_ms": 2053.1472159782425,
+   "out": 80
+  },
+  {
+   "round": 4,
+   "session": 27,
+   "prompt_len": 2705,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 596.1364000104368,
+   "latency_ms": 2161.5846450440586,
+   "out": 95
+  },
+  {
+   "round": 4,
+   "session": 29,
+   "prompt_len": 2744,
+   "cached": 2432,
+   "host_loaded": 2432,
+   "ttft_ms": 965.6741550425068,
+   "latency_ms": 2206.336691044271,
+   "out": 73
+  },
+  {
+   "round": 4,
+   "session": 30,
+   "prompt_len": 2758,
+   "cached": 2448,
+   "host_loaded": 2448,
+   "ttft_ms": 1081.2345549929887,
+   "latency_ms": 2216.2991650402546,
+   "out": 64
+  },
+  {
+   "round": 5,
+   "session": 2,
+   "prompt_len": 3064,
+   "cached": 2752,
+   "host_loaded": 2752,
+   "ttft_ms": 817.275034962222,
+   "latency_ms": 1812.187887961045,
+   "out": 59
+  },
+  {
+   "round": 5,
+   "session": 0,
+   "prompt_len": 3042,
+   "cached": 2736,
+   "host_loaded": 2736,
+   "ttft_ms": 1016.0622999537736,
+   "latency_ms": 2422.035439987667,
+   "out": 85
+  },
+  {
+   "round": 5,
+   "session": 1,
+   "prompt_len": 3050,
+   "cached": 2736,
+   "host_loaded": 2736,
+   "ttft_ms": 986.516808043234,
+   "latency_ms": 2312.17915401794,
+   "out": 79
+  },
+  {
+   "round": 4,
+   "session": 31,
+   "prompt_len": 2707,
+   "cached": 2400,
+   "host_loaded": 2400,
+   "ttft_ms": 1148.6092659179121,
+   "latency_ms": 2730.348143959418,
+   "out": 93
+  },
+  {
+   "round": 5,
+   "session": 4,
+   "prompt_len": 3025,
+   "cached": 2720,
+   "host_loaded": 2720,
+   "ttft_ms": 795.4139629146084,
+   "latency_ms": 1668.9904709346592,
+   "out": 54
+  },
+  {
+   "round": 5,
+   "session": 5,
+   "prompt_len": 3128,
+   "cached": 2816,
+   "host_loaded": 2816,
+   "ttft_ms": 919.225346064195,
+   "latency_ms": 2231.883445987478,
+   "out": 78
+  },
+  {
+   "round": 5,
+   "session": 3,
+   "prompt_len": 3052,
+   "cached": 2752,
+   "host_loaded": 2752,
+   "ttft_ms": 950.6352579919621,
+   "latency_ms": 2587.701612035744,
+   "out": 97
+  },
+  {
+   "round": 5,
+   "session": 7,
+   "prompt_len": 3066,
+   "cached": 2752,
+   "host_loaded": 2752,
+   "ttft_ms": 956.3047339906916,
+   "latency_ms": 2137.1838350314647,
+   "out": 75
+  },
+  {
+   "round": 5,
+   "session": 8,
+   "prompt_len": 3028,
+   "cached": 2720,
+   "host_loaded": 2720,
+   "ttft_ms": 746.1476849857718,
+   "latency_ms": 2091.7953030439094,
+   "out": 85
+  },
+  {
+   "round": 5,
+   "session": 6,
+   "prompt_len": 3102,
+   "cached": 2800,
+   "host_loaded": 2800,
+   "ttft_ms": 872.7607099572197,
+   "latency_ms": 2459.3681750120595,
+   "out": 97
+  },
+  {
+   "round": 5,
+   "session": 9,
+   "prompt_len": 3066,
+   "cached": 2752,
+   "host_loaded": 2752,
+   "ttft_ms": 1087.6433240482584,
+   "latency_ms": 2145.923749078065,
+   "out": 62
+  },
+  {
+   "round": 5,
+   "session": 10,
+   "prompt_len": 3024,
+   "cached": 2720,
+   "host_loaded": 2720,
+   "ttft_ms": 1065.7622450962663,
+   "latency_ms": 2150.6514120846987,
+   "out": 64
+  },
+  {
+   "round": 5,
+   "session": 11,
+   "prompt_len": 3105,
+   "cached": 2800,
+   "host_loaded": 2800,
+   "ttft_ms": 1115.7486090669408,
+   "latency_ms": 2108.9437380433083,
+   "out": 60
+  },
+  {
+   "round": 5,
+   "session": 12,
+   "prompt_len": 3043,
+   "cached": 2736,
+   "host_loaded": 2736,
+   "ttft_ms": 1109.295836999081,
+   "latency_ms": 2064.572500064969,
+   "out": 57
+  },
+  {
+   "round": 5,
+   "session": 13,
+   "prompt_len": 3026,
+   "cached": 2720,
+   "host_loaded": 2720,
+   "ttft_ms": 1079.4044490903616,
+   "latency_ms": 2196.8161980621517,
+   "out": 66
+  },
+  {
+   "round": 5,
+   "session": 14,
+   "prompt_len": 3055,
+   "cached": 2752,
+   "host_loaded": 2752,
+   "ttft_ms": 1375.3057080321014,
+   "latency_ms": 2606.062978040427,
+   "out": 68
+  },
+  {
+   "round": 5,
+   "session": 17,
+   "prompt_len": 3023,
+   "cached": 2720,
+   "host_loaded": 2720,
+   "ttft_ms": 1137.5675529707223,
+   "latency_ms": 2063.639543019235,
+   "out": 54
+  },
+  {
+   "round": 5,
+   "session": 19,
+   "prompt_len": 3051,
+   "cached": 2736,
+   "host_loaded": 2736,
+   "ttft_ms": 1294.443287071772,
+   "latency_ms": 2087.8784540109336,
+   "out": 51
+  },
+  {
+   "round": 5,
+   "session": 15,
+   "prompt_len": 3054,
+   "cached": 2752,
+   "host_loaded": 2752,
+   "ttft_ms": 1100.26650398504,
+   "latency_ms": 2544.84315298032,
+   "out": 82
+  },
+  {
+   "round": 5,
+   "session": 18,
+   "prompt_len": 3076,
+   "cached": 2768,
+   "host_loaded": 2768,
+   "ttft_ms": 1252.9081590473652,
+   "latency_ms": 2441.66931102518,
+   "out": 68
+  },
+  {
+   "round": 5,
+   "session": 22,
+   "prompt_len": 3101,
+   "cached": 2800,
+   "host_loaded": 2800,
+   "ttft_ms": 943.271295982413,
+   "latency_ms": 1912.296205991879,
+   "out": 61
+  },
+  {
+   "round": 5,
+   "session": 21,
+   "prompt_len": 3076,
+   "cached": 2768,
+   "host_loaded": 2768,
+   "ttft_ms": 876.8326740246266,
+   "latency_ms": 1965.203006984666,
+   "out": 67
+  },
+  {
+   "round": 5,
+   "session": 23,
+   "prompt_len": 3037,
+   "cached": 2736,
+   "host_loaded": 2736,
+   "ttft_ms": 768.066696007736,
+   "latency_ms": 1760.185024002567,
+   "out": 63
+  },
+  {
+   "round": 5,
+   "session": 16,
+   "prompt_len": 3088,
+   "cached": 2784,
+   "host_loaded": 2784,
+   "ttft_ms": 1155.9567289659753,
+   "latency_ms": 2943.800055072643,
+   "out": 99
+  },
+  {
+   "round": 5,
+   "session": 20,
+   "prompt_len": 3079,
+   "cached": 2768,
+   "host_loaded": 2768,
+   "ttft_ms": 796.346799004823,
+   "latency_ms": 2576.2822789838538,
+   "out": 95
+  },
+  {
+   "round": 5,
+   "session": 24,
+   "prompt_len": 3077,
+   "cached": 2768,
+   "host_loaded": 2768,
+   "ttft_ms": 1206.3708789646626,
+   "latency_ms": 2252.4316780036315,
+   "out": 50
+  },
+  {
+   "round": 5,
+   "session": 25,
+   "prompt_len": 3085,
+   "cached": 2784,
+   "host_loaded": 2784,
+   "ttft_ms": 1320.0469460571185,
+   "latency_ms": 2341.1893390584737,
+   "out": 53
+  },
+  {
+   "round": 5,
+   "session": 26,
+   "prompt_len": 3059,
+   "cached": 2752,
+   "host_loaded": 2752,
+   "ttft_ms": 1208.8730180403218,
+   "latency_ms": 2261.1610899912193,
+   "out": 61
+  },
+  {
+   "round": 5,
+   "session": 28,
+   "prompt_len": 3061,
+   "cached": 2752,
+   "host_loaded": 2752,
+   "ttft_ms": 1422.8094239952043,
+   "latency_ms": 2526.756525039673,
+   "out": 80
+  },
+  {
+   "round": 5,
+   "session": 27,
+   "prompt_len": 3100,
+   "cached": 2800,
+   "host_loaded": 2800,
+   "ttft_ms": 1342.0610210159793,
+   "latency_ms": 2606.550592929125,
+   "out": 90
+  },
+  {
+   "round": 5,
+   "session": 29,
+   "prompt_len": 3117,
+   "cached": 2816,
+   "host_loaded": 2816,
+   "ttft_ms": 1309.7259450005367,
+   "latency_ms": 2359.64406398125,
+   "out": 81
+  },
+  {
+   "round": 5,
+   "session": 30,
+   "prompt_len": 3122,
+   "cached": 2816,
+   "host_loaded": 2816,
+   "ttft_ms": 1017.6762531045824,
+   "latency_ms": 2005.9240640839562,
+   "out": 94
+  },
+  {
+   "round": 5,
+   "session": 31,
+   "prompt_len": 3100,
+   "cached": 0,
+   "host_loaded": 0,
+   "ttft_ms": 1074.882424902171,
+   "latency_ms": 1984.0701170032844,
+   "out": 96
+  }
+ ]
+}

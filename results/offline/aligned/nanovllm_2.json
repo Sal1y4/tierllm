@@ -1,0 +1,34 @@
+{
+ "summary": {
+  "time_s": 40.16,
+  "output_tokens": 133966,
+  "output_tok_per_s": 3335.6,
+  "label": "nano-vllm offline",
+  "engine": "nano-vllm @bb823b3",
+  "kv_tokens": 59392,
+  "engine_kwargs": {
+   "enforce_eager": false,
+   "max_model_len": 4096,
+   "max_num_seqs": 256,
+   "max_num_batched_tokens": 8192,
+   "gpu_memory_utilization": 0.9
+  },
+  "config": {
+   "mode": "offline",
+   "model": "Qwen/Qwen3-0.6B",
+   "kv_tokens": 59392,
+   "max_num_seqs": 256,
+   "max_batched_tokens": 8192,
+   "mem": 0.9,
+   "sessions": 32,
+   "rounds": 6,
+   "first_len": 1200,
+   "turn_len": 300,
+   "out_len": 100,
+   "clients": 16,
+   "seed": 0,
+   "out": "../results/offline/aligned/nanovllm_2.json"
+  }
+ },
+ "records": null
+}

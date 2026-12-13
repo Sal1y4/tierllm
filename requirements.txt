@@ -1,0 +1,11 @@
+# Versions used for every number in README/docs (RTX 5070, CUDA 12.8 wheels).
+torch==2.11.0
+triton==3.6.0
+transformers==4.57.1   # tokenizer, and the HF reference in check_vs_hf.py
+safetensors==0.8.0
+huggingface_hub==0.36.2
+numpy==2.5.4
+fastapi==0.168.0       # tierllm.server
+uvicorn==0.56.0
+pydantic==2.14.4
+pytest==9.1.1

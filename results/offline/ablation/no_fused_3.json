@@ -1,0 +1,37 @@
+{
+ "engine": "tierllm",
+ "model": "Qwen/Qwen3-0.6B",
+ "num_seqs": 256,
+ "time_s": 44.08,
+ "output_tokens": 133966,
+ "output_tok_per_s": 3039.4,
+ "kv_pages": 3715,
+ "scheduler": {
+  "prefill_steps": 130,
+  "decode_steps": 2828,
+  "retractions": 0,
+  "prefill_tokens": 142830,
+  "decode_tokens": 133968,
+  "admission_blocked": 1925,
+  "admitted_tokens": 142830,
+  "admitted_cached_tokens": 0,
+  "prefill_time": 7.122219828888774,
+  "decode_time": 37.00722374790348
+ },
+ "args": {
+  "model": "Qwen/Qwen3-0.6B",
+  "num_seqs": 256,
+  "max_input": 1024,
+  "max_output": 1024,
+  "chunk": 8192,
+  "max_running": 256,
+  "graph_bs": 256,
+  "no_graph": false,
+  "no_radix": false,
+  "no_overlap": false,
+  "no_fused": true,
+  "mem": 0.9,
+  "gpu_pages": 3715,
+  "out": "results/offline/ablation/no_fused_3.json"
+ }
+}

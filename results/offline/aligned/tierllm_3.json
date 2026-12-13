@@ -1,0 +1,35 @@
+{
+ "engine": "tierllm",
+ "model": "Qwen/Qwen3-0.6B",
+ "num_seqs": 256,
+ "time_s": 47.32,
+ "output_tokens": 133966,
+ "output_tok_per_s": 2831.4,
+ "kv_pages": 3715,
+ "scheduler": {
+  "prefill_steps": 126,
+  "decode_steps": 2976,
+  "retractions": 0,
+  "prefill_tokens": 142830,
+  "decode_tokens": 133717,
+  "admission_blocked": 2093,
+  "admitted_tokens": 142830,
+  "admitted_cached_tokens": 0,
+  "prefill_time": 6.011939981020987,
+  "decode_time": 41.35080925968941
+ },
+ "args": {
+  "model": "Qwen/Qwen3-0.6B",
+  "num_seqs": 256,
+  "max_input": 1024,
+  "max_output": 1024,
+  "chunk": 8192,
+  "max_running": 256,
+  "graph_bs": 256,
+  "no_graph": false,
+  "no_radix": false,
+  "mem": 0.9,
+  "gpu_pages": 3715,
+  "out": "results/offline/aligned/tierllm_3.json"
+ }
+}

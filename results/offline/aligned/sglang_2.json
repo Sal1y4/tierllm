@@ -1,0 +1,17 @@
+{
+ "engine": "sglang 1.0.0",
+ "model": "Qwen/Qwen3-0.6B",
+ "num_seqs": 256,
+ "time_s": 36.92,
+ "output_tokens": 133966,
+ "output_tok_per_s": 3628.6,
+ "args": {
+  "model": "Qwen/Qwen3-0.6B",
+  "num_seqs": 256,
+  "max_input": 1024,
+  "max_output": 1024,
+  "mem": 0.85,
+  "extra": "{\"max_total_tokens\": 59440, \"max_running_requests\": 256, \"chunked_prefill_size\": 8192, \"cuda_graph_max_bs_decode\": 256}",
+  "out": "results/offline/aligned/sglang_2.json"
+ }
+}
